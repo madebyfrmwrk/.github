@@ -15,14 +15,14 @@ We focus on creating systems that are clear, functional, and built to last.
   <tr>
     <td align="center" width="50%">
       <a href="https://playtester.io">
-        <img src="https://playtester.io/og/default.webp" alt="Playtester" width="100%" />
+        <img src="https://playtester.io/og/default.jpg" alt="Playtester" width="100%" />
         <h3>Playtester</h3>
       </a>
       <p>Discover and join playtests for upcoming games.</p>
     </td>
     <td align="center" width="50%">
       <a href="#">
-        <img src="https://playtester.io/og/default.webp" alt="" width="100%" />
+        <img src="https://playtester.io/og/default.jpg" alt="" width="100%" />
         <h3>Coming soon</h3>
       </a>
       <p>...</p>
